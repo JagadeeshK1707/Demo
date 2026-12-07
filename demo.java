@@ -19,5 +19,7 @@ public class AddNumbers {
 
         scanner.close();
 
+        System.out.println("hello world");
+
     }
 }
