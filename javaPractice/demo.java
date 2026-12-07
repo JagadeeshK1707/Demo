@@ -5,6 +5,8 @@ public class demo {
     }
 
     public void sub(){
+
         System.out.println(8-9);
+
     }
 }
