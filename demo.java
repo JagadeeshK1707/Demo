@@ -11,6 +11,6 @@ public class AddNumbers {
         int num2 = scanner.nextInt();
 
         System.out.println("Sum: " + (num1 + num2));
-
+        scanner.close();
     }
 }
