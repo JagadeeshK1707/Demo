@@ -12,10 +12,10 @@ public class AddNumbers {
 
         System.out.println("Sum: " + (num1 + num2));
 
+        
 
-
-        Systam.out.println("hello");
-
+        System.out.println("hello");
+        System.out.println("world");
 
         scanner.close();
 
